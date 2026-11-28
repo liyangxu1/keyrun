@@ -12,11 +12,11 @@ The Typora material is intended to support students and researchers in learning,
 
 Typora official website: [https://typora.io/](https://typora.io/)
 
-KeyRun is a learning and research tool entry for JetBrains IDEs. It is used to quickly handle related JetBrains IDE configuration in a local test environment.
+I built KeyRun so you can spend less time setting up tools and more time writing code. Whether you're studying computer science or teaching yourself to code, you can use KeyRun to explore how software is configured and activated on your own computer. Choose your operating system, run one command, and follow the prompts. There are no ads, and you don't need to follow any social media accounts.
+
+Use now: [liyangxu1.github.io/keyrun/](https://liyangxu1.github.io/keyrun/)
 
 If you are learning to code, join QQ group `920344087` to ask questions and discuss programming.
-
-Project website: https://liyangxu1.github.io/keyrun/
 
 This tool is only for learning, research, and testing purposes. It must not be used for commercial scenarios, to bypass official software licensing, or for any purpose that violates software license agreements, platform rules, or local laws and regulations. For commercial use, please purchase an official JetBrains license.
 
@@ -44,19 +44,14 @@ Before running it, please understand that this tool modifies JetBrains IDE confi
 
 ## Supported Products
 
-- IntelliJ IDEA
-- CLion
-- PhpStorm
-- GoLand
-- PyCharm
-- WebStorm
-- Rider
-- DataGrip
-- RubyMine
-- AppCode
-- DataSpell
-- RustRover
-- Typora
+- **JetBrains IDEs**: IntelliJ IDEA, PyCharm, GoLand, WebStorm, CLion, PhpStorm, Rider, DataGrip, RubyMine, RustRover, DataSpell, and AppCode. Compatibility varies by version.
+- **Typora**: A macOS tool is available. The Windows and Linux tools are still experimental.
+
+## Feedback and Contributions
+
+If KeyRun has saved you time, share it with a friend who's learning to code, or give the repository a **Star**. Knowing it's useful to you is what keeps me working on it.
+
+Is there an app you'd like KeyRun to support? [Open an issue](https://github.com/liyangxu1/keyrun/issues) with the app's name, version, and your operating system, or reach me in QQ group `920344087`. If you've already added support, pull requests are welcome.
 
 ## Before Use
 
@@ -126,3 +121,5 @@ This project opposes the 996 work schedule. Users must keep the license notice, 
 ## Disclaimer
 
 This tool is only for learning, research, and testing. It does not provide any commercial licensing capability and must not be used commercially or to bypass official licensing. Any licensing, compliance, data, configuration, or system risks caused by using this tool are the sole responsibility of the user.
+
+Finally, KeyRun is for learning and research only. It is not a substitute for a software license. When you can afford to, please buy a license directly from [JetBrains](https://www.jetbrains.com/) or [Typora](https://typora.io/). Supporting the developers helps them keep improving the tools you enjoy.

@@ -12,11 +12,11 @@ Typora 相关内容仅用于支持学习阶段的学生和研究者进行学习�
 
 Typora 官网：[https://typora.io/](https://typora.io/)
 
-KeyRun 是一个面向 JetBrains 系列 IDE 的学习研究工具入口，用于在本机测试环境中快速处理 JetBrains IDE 的相关配置。
+我做 KeyRun，是希望正在学编程的你能少花些时间折腾工具，多花些时间写代码。不论你是计算机专业的学生，还是自学编程的爱好者，都可以用它在本机学习和研究软件的配置与激活流程。选好自己的操作系统，一行命令就能开始，后续按提示操作即可。没有广告，也不用关注任何公众号或社交账号。
+
+直接使用：[liyangxu1.github.io/keyrun/](https://liyangxu1.github.io/keyrun/)
 
 学习编程的小伙伴可以加入 QQ 群 `920344087`，有不懂的问题可以随时交流。
-
-项目使用地址：https://liyangxu1.github.io/keyrun/
 
 本工具仅用于学习、研究和测试用途。不得用于商业化场景，不得用于规避正版软件授权，不得用于任何违反软件许可协议、平台规则或当地法律法规的用途。商业使用请购买 JetBrains 官方许可证。
 
@@ -44,19 +44,14 @@ KeyRun 是一个面向 JetBrains 系列 IDE 的学习研究工具入口，用于
 
 ## 支持产品
 
-- IntelliJ IDEA
-- CLion
-- PhpStorm
-- GoLand
-- PyCharm
-- WebStorm
-- Rider
-- DataGrip
-- RubyMine
-- AppCode
-- DataSpell
-- RustRover
-- Typora
+- **JetBrains 系列**：IntelliJ IDEA、PyCharm、GoLand、WebStorm、CLion、PhpStorm、Rider、DataGrip、RubyMine、RustRover、DataSpell 和 AppCode。具体兼容性因版本而异。
+- **Typora**：提供 macOS 工具，Windows 和 Linux 工具目前仍为实验版。
+
+## 反馈与贡献
+
+如果 KeyRun 帮你省了时间，欢迎把它推荐给一起学编程的朋友，也可以给仓库点个 **Star**。让我知道这个项目对你有用，就是我继续维护它的动力。
+
+有希望加入的软件？欢迎[提一个 Issue](https://github.com/liyangxu1/keyrun/issues)，告诉我软件名称、版本和你使用的系统；也可以通过 QQ 群 `920344087` 联系我。已经做了适配的朋友，欢迎直接提交 PR。
 
 ## 使用前注意
 
@@ -126,3 +121,5 @@ Linux 在 Bash 终端中执行：
 ## 免责声明
 
 本工具仅供学习、研究和测试使用，不提供任何商业授权能力，不应被用于商业化使用或规避正版授权。由使用本工具产生的授权、合规、数据、配置或系统风险，均由使用者自行承担。
+
+最后，KeyRun 仅供学习和研究，不替代软件的正版授权。等有能力时，希望你能到 [JetBrains 官网](https://www.jetbrains.com/)或 [Typora 官网](https://typora.io/)购买正版。支持开发者，也是让自己喜欢的软件越做越好的一种方式。
