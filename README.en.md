@@ -69,13 +69,13 @@ The standalone [shell tool](./scripts/typora.sh) was adapted from the [upstream 
 Save your documents and quit Typora before running this command in Terminal. The script runs only if the download succeeds. It reads the machine code and email address directly from the terminal.
 
 ```bash
-(script=$(mktemp -t keyrun-typora) && trap 'rm -f "$script"' EXIT && curl -fL --retry 2 https://raw.githubusercontent.com/liyangxu1/keyrun/codex/typora-shell-tool/scripts/typora.sh -o "$script" && /bin/bash "$script")
+(script=$(mktemp -t keyrun-typora) && trap 'rm -f "$script"' EXIT && curl -fL --retry 2 https://raw.githubusercontent.com/liyangxu1/keyrun/main/scripts/typora.sh -o "$script" && /bin/bash "$script")
 ```
 
 You can also download the script first, specify a custom app location, or restore a backup:
 
 ```bash
-curl -fL --retry 2 https://raw.githubusercontent.com/liyangxu1/keyrun/codex/typora-shell-tool/scripts/typora.sh -o typora.sh
+curl -fL --retry 2 https://raw.githubusercontent.com/liyangxu1/keyrun/main/scripts/typora.sh -o typora.sh
 bash typora.sh --app "$HOME/Applications/Typora.app"
 bash typora.sh --app "$HOME/Applications/Typora.app" --restore
 ```

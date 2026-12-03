@@ -69,13 +69,13 @@ Typora 官网：[https://typora.io/](https://typora.io/)
 先保存文档并退出 Typora，在终端执行以下命令，下载成功后才运行；交互输入直接读取终端，支持机器码和邮箱输入：
 
 ```bash
-(script=$(mktemp -t keyrun-typora) && trap 'rm -f "$script"' EXIT && curl -fL --retry 2 https://raw.githubusercontent.com/liyangxu1/keyrun/codex/typora-shell-tool/scripts/typora.sh -o "$script" && /bin/bash "$script")
+(script=$(mktemp -t keyrun-typora) && trap 'rm -f "$script"' EXIT && curl -fL --retry 2 https://raw.githubusercontent.com/liyangxu1/keyrun/main/scripts/typora.sh -o "$script" && /bin/bash "$script")
 ```
 
 也可下载后执行，自定义应用位置或恢复备份：
 
 ```bash
-curl -fL --retry 2 https://raw.githubusercontent.com/liyangxu1/keyrun/codex/typora-shell-tool/scripts/typora.sh -o typora.sh
+curl -fL --retry 2 https://raw.githubusercontent.com/liyangxu1/keyrun/main/scripts/typora.sh -o typora.sh
 bash typora.sh --app "$HOME/Applications/Typora.app"
 bash typora.sh --app "$HOME/Applications/Typora.app" --restore
 ```
