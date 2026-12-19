@@ -12,6 +12,10 @@ Typora 相关内容仅用于支持学习阶段的学生和研究者进行学习�
 
 Typora 官网：[https://typora.io/](https://typora.io/)
 
+即将针对 Navicat 添加相关支持。 Navicat 相关内容仅用于支持学习阶段的学生和研究者进行学习、研究和测试。请遵守 Navicat 的软件许可条款，具备条件后请购买并使用 Navicat 正版授权，支持软件的持续开发。
+
+Navicat 官网：[https://www.navicat.com/](https://www.navicat.com/)
+
 我做 KeyRun，是希望正在学编程的你能少花些时间折腾工具，多花些时间写代码。不论你是计算机专业的学生，还是自学编程的爱好者，都可以用它在本机学习和研究软件的配置与激活流程。选好自己的操作系统，一行命令就能开始，后续按提示操作即可。没有广告，也不用关注任何公众号或社交账号。
 
 直接使用：[liyangxu1.github.io/keyrun/](https://liyangxu1.github.io/keyrun/)
@@ -46,6 +50,7 @@ Typora 官网：[https://typora.io/](https://typora.io/)
 
 - **JetBrains 系列**：IntelliJ IDEA、PyCharm、GoLand、WebStorm、CLion、PhpStorm、Rider、DataGrip、RubyMine、RustRover、DataSpell 和 AppCode。具体兼容性因版本而异。
 - **Typora**：提供 macOS 工具，Windows 和 Linux 工具目前仍为实验版。
+- **Navicat**：工具即将发布，敬请期待。
 
 ## 反馈与贡献
 

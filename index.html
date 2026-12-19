@@ -279,7 +279,8 @@
             color: var(--muted);
         }
 
-        .quick-commands {
+        .quick-commands,
+        .product-notice {
             margin: 0 0 34px;
             padding: 22px;
             border: 1px solid rgba(226, 226, 222, 0.95);
@@ -288,18 +289,37 @@
             box-shadow: 0 18px 44px rgba(24, 24, 24, 0.08);
         }
 
-        .quick-commands h2 {
+        .quick-commands h2,
+        .product-notice h2 {
             margin: 0;
             font-size: 24px;
         }
 
-        .quick-commands > p {
-            margin: 8px 0 18px;
+        .quick-commands > p,
+        .product-notice > p {
+            margin: 8px 0 0;
             color: var(--muted);
             line-height: 1.7;
         }
 
+        .notice-heading {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .notice-badge {
+            padding: 3px 9px;
+            border-radius: 6px;
+            background: #fff3ca;
+            color: #805708;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
         .command-grid {
+            margin-top: 18px;
             display: grid;
             grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 14px;
@@ -602,7 +622,8 @@
                 margin-top: 8px;
             }
 
-            .quick-commands {
+            .quick-commands,
+            .product-notice {
                 padding: 16px;
                 margin-bottom: 26px;
             }
@@ -737,6 +758,15 @@
                     </div>
                 </article>
             </div>
+        </section>
+
+        <section class="product-notice" aria-labelledby="navicatTitle">
+            <div class="notice-heading">
+                <img src="assets/navicat.svg" alt="" width="32" height="32">
+                <h2 id="navicatTitle">Navicat</h2>
+                <span class="notice-badge">即将上线</span>
+            </div>
+            <p>Navicat 工具即将发布，敬请期待。</p>
         </section>
 
         <section aria-labelledby="productsTitle">

@@ -46,6 +46,7 @@ Before running it, please understand that this tool modifies JetBrains IDE confi
 
 - **JetBrains IDEs**: IntelliJ IDEA, PyCharm, GoLand, WebStorm, CLion, PhpStorm, Rider, DataGrip, RubyMine, RustRover, DataSpell, and AppCode. Compatibility varies by version.
 - **Typora**: A macOS tool is available. The Windows and Linux tools are still experimental.
+- **Navicat**: Coming soon. Stay tuned!
 
 ## Feedback and Contributions
 
